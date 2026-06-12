@@ -33,7 +33,7 @@
 // [2] 설정값
 // ───────────────────────────────────────────────
 const char *ssid = "U+NetE51C";       // 와이파이 이름
-const char *password = "DA9969P73#";   // 와이파이 비밀번호
+const char *password = "DA9969";   // 와이파이 비밀번호
 
 const int UDP_PORT = 4210;    // PC에서 데이터를 받을 UDP 포트
 const int STREAM_PORT = 81;   // 영상을 내보낼 포트 (http://IP:81/stream)
